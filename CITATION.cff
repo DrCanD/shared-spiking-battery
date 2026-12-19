@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the archived software version used in your analysis."
+type: software
+title: "Shared Spiking Battery Estimation: Models and FPGA Measurement Analysis"
+authors:
+  - family-names: "Dikmen"
+    given-names: "İsmail Can"
+    affiliation: "Istinye University"
+    orcid: "https://orcid.org/0000-0002-7747-7777"
+repository-code: "https://github.com/DrCanD/shared-spiking-battery"
+version: "1.0.0"
+license: MIT
+abstract: >-
+  Research software for estimating battery state of charge and state of health
+  with a shared spiking network. The release includes model and training code,
+  cell-level evaluation results, extended Kalman filter comparisons and
+  paired measurements from five FPGA designs on the AMD Kria KV260.
+keywords:
+  - battery management
+  - state of charge
+  - state of health
+  - spiking neural networks
+  - FPGA
+  - eVTOL

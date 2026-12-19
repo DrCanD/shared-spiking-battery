@@ -1,0 +1,11 @@
+{
+  "version": "v6_current_capacity_dod_corrected",
+  "definition": "SoC = remaining charge / contemporaneous complete-reference capacity",
+  "reference_anchor": "Preserved exact raw-derived coordinate-corrected quasi-OCV anchor",
+  "capacity": "Linear interpolation of complete RPT capacities to mission start; held constant within each mission",
+  "extrapolation": "Forbidden; uncovered records have NaN targets and are excluded after the original fixed record selection",
+  "charge_integral": "Trapezoidal integration of stored float32 current on the original one-second grid",
+  "training": "Reinitialize all models; do not load old weights",
+  "reference_reconstruction_max_pp": 7.62939453125e-06,
+  "selected_missions": 6430
+}
