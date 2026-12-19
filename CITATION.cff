@@ -9,6 +9,8 @@ authors:
     orcid: "https://orcid.org/0000-0002-7747-7777"
 repository-code: "https://github.com/DrCanD/shared-spiking-battery"
 version: "1.0.0"
+doi: "10.5281/zenodo.25414236"
+date-released: "2026-12-19"
 license: MIT
 abstract: >-
   Research software for estimating battery state of charge and state of health

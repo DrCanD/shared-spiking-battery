@@ -1,5 +1,7 @@
 # Shared Spiking Battery Estimation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25414236.svg)](https://doi.org/10.5281/zenodo.25414236)
+
 **Can a network trained to estimate battery charge also estimate battery health without running a second temporal network?**
 
 This repository accompanies *FPGA Validation and Measured Cost of a Shared Spiking Network for Battery Charge and Health Estimation* by [İsmail Can Dikmen](https://orcid.org/0000-0002-7747-7777), Istinye University.
@@ -55,4 +57,6 @@ Each latency distribution covers 1,444,237 updates. The SNN used fewer DSPs and 
 
 This release contains research software, derived reference labels and measurement summaries. The original sensor recordings remain with the dataset providers. Trained weights, FPGA design files, bitstreams and raw power traces are outside the release. The linked [results guide](docs/results.md) explains which quantities can be recomputed from the archived summaries.
 
-Please cite the software version you use and the original datasets listed in the [training guide](docs/training.md). The [MIT license](LICENSE) applies to this repository's original material. The source datasets retain their own terms.
+Dikmen, İ. C. (2026). *Shared Spiking Battery Estimation: Models and FPGA Measurement Analysis* (v1.0.0). Zenodo. [https://doi.org/10.5281/zenodo.25414236](https://doi.org/10.5281/zenodo.25414236)
+
+Please also cite the original datasets listed in the [training guide](docs/training.md). The [MIT license](LICENSE) applies to this repository's original material. The source datasets retain their own terms.
